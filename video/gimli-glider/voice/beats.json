@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "name": "hook",
+  "start": 0.0,
+  "end": 5.544,
+  "text": "Pesawat jumbo kehabisan bensin di ketinggian dua belas ribu meter... lalu mendarat di arena balap.",
+  "startFrame": 0,
+  "endFrame": 166
+ },
+ {
+  "id": 2,
+  "name": "setting",
+  "start": 5.994,
+  "end": 17.586,
+  "text": "Kanada, tahun seribu sembilan ratus delapan puluh tiga. Negara itu sedang pindah dari pon ke kilogram. Boeing tujuh enam tujuh milik Air Canada adalah pesawat pertama yang memakai satuan baru.",
+  "startFrame": 180,
+  "endFrame": 528
+ },
+ {
+  "id": 3,
+  "name": "aksi",
+  "start": 17.936,
+  "end": 35.504,
+  "text": "Penerbangan itu butuh dua puluh dua ribu tiga ratus kilogram bahan bakar. Alat ukurnya rusak, jadi tangki dicek manual. Lalu seseorang menghitung dalam pon. Pesawat berangkat dengan kurang dari separuh bensin. Di tengah jalan, mesin kiri mati. Lalu mesin kanan.",
+  "startFrame": 538,
+  "endFrame": 1065
+ },
+ {
+  "id": 4,
+  "name": "snap",
+  "start": 35.854,
+  "end": 47.542,
+  "text": "Pesawat seratus tiga puluh ton itu mendadak jadi layang-layang raksasa. Untung, kopilotnya pernah bertugas di bekas pangkalan militer di Gimli. Dan kaptennya, ternyata pilot pesawat layang.",
+  "startFrame": 1076,
+  "endFrame": 1426
+ },
+ {
+  "id": 5,
+  "name": "deadpan",
+  "start": 47.942,
+  "end": 55.43,
+  "text": "Untungnya, landasan itu masih ada. Sialnya, sekarang jadi arena balap, dan hari itu hari keluarga.",
+  "startFrame": 1438,
+  "endFrame": 1663
+ },
+ {
+  "id": 6,
+  "name": "analogi",
+  "start": 55.83,
+  "end": 66.942,
+  "text": "Pesawat meluncur tujuh belas menit. Saat mendekat, sang kapten memiringkan pesawat menyamping, seperti mobil drifting. Udara jadi rem, dan ketinggian cepat terbuang.",
+  "startFrame": 1675,
+  "endFrame": 2008
+ },
+ {
+  "id": 7,
+  "name": "konsekuensi",
+  "start": 67.292,
+  "end": 79.028,
+  "text": "Roda depan patah, hidung pesawat menyeret landasan. Anak-anak bersepeda sempat menyingkir. Tidak ada yang meninggal. Penyelidik menyalahkan prosedur dan pelatihan maskapai.",
+  "startFrame": 2019,
+  "endFrame": 2371
+ },
+ {
+  "id": 8,
+  "name": "twist",
+  "start": 79.378,
+  "end": 86.746,
+  "text": "Pesawat itu terbang lagi sampai dua ribu delapan. Dan balapan gokarnya? Tetap jalan besok harinya.",
+  "startFrame": 2381,
+  "endFrame": 2602
+ }
+]
